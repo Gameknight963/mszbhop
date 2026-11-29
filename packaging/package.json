@@ -1,0 +1,22 @@
+{
+  "name": "mszbhop",
+  "namespace": "gameknight963",
+  "community": "miside-zero",
+  "website": "https://github.com/Gameknight963/mszbhop",
+  "description": "source style bunny hopping for msz cause why not",
+  "projects": [
+    "mszbhop.csproj"
+  ],
+  "versionSource": "Properties/AssemblyInfo.cs",
+  "versionPattern": "MelonInfo\\([^,]+,\\s*\"[^\"]+\",\\s*\"(\\d+\\.\\d+\\.\\d+)\"",
+  "readme": "packaging/README.md",
+  "dependencies": [
+    "LavaGang-MelonLoader-0.7.3"
+  ],
+  "files": [
+    {
+      "source": "bin/Release/net472/mszbhop.dll",
+      "destination": "Mods/mszbhop.dll"
+    }
+  ]
+}

@@ -1,8 +1,6 @@
 <Project>
   <PropertyGroup>
-    <GamePath Condition="'$(GamePath)' == ''">C:\Users\sebis\projects\launcherdotnet\launcherdotnet\bin\Debug\net10.0-windows\games\latest_ae98e5f0-6d64-465b-ba5a-3ab7ec1fd178</GamePath>
-    <GameAssembliesPath Condition="'$(GameAssembliesPath)' == ''">$(GamePath)/MiSide Zero_Data/Managed</GameAssembliesPath>
-    <LoaderAssembliesPath Condition="'$(LoaderAssembliesPath)' == ''">$(GamePath)/MelonLoader/net6</LoaderAssembliesPath>
-    <DeployOnBuild Condition="'$(DeployOnBuild)' == ''">true</DeployOnBuild>
+    <GameAssembliesPath Condition="'$(GameAssembliesPath)' == ''">$(MSBuildThisFileDirectory)dependencies</GameAssembliesPath>
+    <DeployOnBuild Condition="'$(DeployOnBuild)' == ''">false</DeployOnBuild>
   </PropertyGroup>
 </Project>
